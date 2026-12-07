@@ -1,0 +1,9 @@
+{
+  "name": "jenkins-cicd-demo",
+  "version": "1.0.0",
+  "description": "AWS Jenkins Docker CI/CD application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
